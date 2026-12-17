@@ -1,0 +1,16 @@
+[
+    {
+      "id": 1,
+      "titre": "Mon Blog",
+      "description": "Un blog développé en PHP",
+      "image": "images/blog.png",
+      "lien": "#"
+    },
+    {
+      "id": 2,
+      "titre": "WOMEN AURA",
+      "description": "Un site e-commerce de vêtements",
+      "image": "images/boutique.png",
+      "lien": "#"
+    }
+  ]
