@@ -1,0 +1,30 @@
+
+[
+{
+    "id":1,
+    "nom":"HTML",
+    "description":"Strecteure des page web"
+    
+},
+
+{
+    "id":2,
+    "nom":"CSS",
+    "description":"Mise en forme des page web."
+    
+},
+
+{
+    "id":3,
+    "nom":"PHP",
+    "description":"Page dynamique des page web ."
+    
+},
+
+{
+    "id":4,
+    "nom":"Javascript",
+    "description":"Création d'interctions  ."
+    
+}
+]
