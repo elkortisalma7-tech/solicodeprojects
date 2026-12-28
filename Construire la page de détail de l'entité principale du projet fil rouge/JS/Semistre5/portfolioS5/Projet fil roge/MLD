@@ -1,0 +1,32 @@
+CATEGORIE
+---------
+id_categorie (PK)
+nom_categorie
+
+PRODUIT
+-------
+id_produit (PK)
+nom
+prix
+image
+id_categorie (FK)
+
+CLIENT
+------
+id_client (PK)
+nom
+telephone
+email
+
+COMMANDE
+--------
+id_commande (PK)
+id_client (FK)
+date
+total
+
+LIGNE_COMMANDE
+--------------
+id_commande (PK, FK)
+id_produit (PK, FK)
+quantite
